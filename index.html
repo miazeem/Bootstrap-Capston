@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="">
+    <!-- Header -->
+    <header class="sticky-top ">
+        <nav class="navbar navbar-expand-lg p-3 navbar-dark bg-dark">
+            <div class="container-fluid ">
+                <a class="navbar-brand fs-3" href="#">Spicy</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 ">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#products">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#contact">Contact</a>
+                        </li>
+
+                    </ul>
+
+                    <button class="btn btn-dark btn-outline-light">Sign In</button>
+
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- hero -->
+        <section class="p-0">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="d-flex flex-column justify-content-center align-items-center text-white bg-dark ps-5 vh-100" style="background-image: url('https://images.unsplash.com/photo-1545247252-17e61235e283?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1414'); 
+            background-size: cover; 
+            background-position: center;">
+                        <h1 class="display-4">Discover the World of Spices</h1>
+                        <p class="lead">Explore our wide range of spices to add flavor to your dishes.</p>
+                        <a href="#" class="btn btn-primary btn-lg">Shop Now</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- items -->
+        <section id="products" class="p-5">
+
+            <div class="container pt-5">
+                <h3 class="text-center">Our Products</h3>
+
+                <div class="row text-center">
+
+                    <!-- Card 1: Turmeric -->
+                    <div class="col-md-4">
+                        <div class="card mb-4 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1606951444141-e5533feb55be?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1935" height="400px" class="card-img-top" alt="Turmeric">
+                            <div class="card-body">
+                                <h5 class="card-title">Turmeric</h5>
+                                <p class="card-text">Golden spice with earthy flavor, known for its powerful health benefits.</p>
+                                <a href="#" class="btn btn-primary">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Cumin -->
+                    <div class="col-md-4">
+                        <div class="card mb-4 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1609324160773-7f3cfacc27ac?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170" height="400px" class="card-img-top" alt="Cumin">
+                            <div class="card-body">
+                                <h5 class="card-title">Cumin</h5>
+                                <p class="card-text">Aromatic seeds that bring a warm, nutty flavor to curries and soups.</p>
+                                <a href="#" class="btn btn-primary">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Cinnamon -->
+                    <div class="col-md-4">
+                        <div class="card mb-4 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1636972955024-3b01f2236b01?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=686" height="400px" class="card-img-top" alt="Cinnamon">
+                            <div class="card-body">
+                                <h5 class="card-title">Cinnamon</h5>
+                                <p class="card-text">Sweet and woody spice widely used in desserts, tea, and baking.</p>
+                                <a href="#" class="btn btn-primary">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Paprika -->
+                    <div class="col-md-4">
+                        <div class="card mb-4 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1548368197-2fdad2455b9c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687" height="400px" class="card-img-top" alt="Paprika">
+                            <div class="card-body">
+                                <h5 class="card-title">Paprika</h5>
+                                <p class="card-text">Ground red pepper that adds color, sweetness, and mild heat.</p>
+                                <a href="#" class="btn btn-primary">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Cardamom -->
+                    <div class="col-md-4">
+                        <div class="card mb-4 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1706116300203-8b0aafe878fc?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687" height="400px" class="card-img-top" alt="Cardamom">
+                            <div class="card-body">
+                                <h5 class="card-title">Cardamom</h5>
+                                <p class="card-text">Fragrant pods with a sweet aroma, perfect for tea and desserts.</p>
+                                <a href="#" class="btn btn-primary">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Black Pepper -->
+                    <div class="col-md-4">
+                        <div class="card mb-4 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1667173296988-ee2c0c3eafb1?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=735" height="400px" class="card-img-top" alt="Black Pepper">
+                            <div class="card-body">
+                                <h5 class="card-title">Black Pepper</h5>
+                                <p class="card-text">Classic spice that adds bold, sharp heat to any dish.</p>
+                                <a href="#" class="btn btn-primary">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+        </section>
+
+
+        <!-- testimonial -->
+        <section class="my-5">
+            <div class="container my-5">
+                <div class="row text-center">
+                    <div class="col mb-5">
+                        <h2>What Our Customers Say</h2>
+                    </div>
+                </div>
+                <div class="row">
+
+                    <!-- Testimonial 1 -->
+                    <div class="col-md-4">
+                        <div class="card mb-4 shadow-sm">
+                            <div class="card-body">
+                                <p class="card-text">"The quality of spices here is unmatched! My dishes have never tasted better."</p>
+                                <h5 class="card-title">- Sarah L.</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="col-md-4">
+                        <div class="card mb-4 shadow-sm">
+                            <div class="card-body">
+                                <p class="card-text">"Fast shipping and excellent customer service. Highly recommend!"</p>
+                                <h5 class="card-title">- Mark D.</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="col-md-4">
+                        <div class="card mb-4 shadow-sm">
+                            <div class="card-body">
+                                <p class="card-text">"A fantastic selection of spices at great prices. Will shop again."</p>
+                                <h5 class="card-title">- Emily R.</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card mb-4 shadow-sm">
+                            <div class="card-body">
+                                <p class="card-text">"Excellent quality and fast delivery. Highly recommend this store!"</p>
+                                <h5 class="card-title">- John D.</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card mb-4 shadow-sm">
+                            <div class="card-body">
+                                <p class="card-text">"The customer service was outstanding, and the products are top-notch."</p>
+                                <h5 class="card-title">- Sarah K.</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card mb-4 shadow-sm">
+                            <div class="card-body">
+                                <p class="card-text">"Great variety of spices and very affordable prices. Loved the experience!"</p>
+                                <h5 class="card-title">- Michael B.</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- About Us -->
+
+        <section id="about">
+            <div class="container py-5">
+                <div class="row text-center">
+                    <div class="col mb-5">
+                        <h2>About Us</h2>
+                        <p>At Spices, we are passionate about bringing you the finest spices from around the world. Our mission is to enhance your culinary experience with high-quality, flavorful spices that inspire creativity in the kitchen.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact US -->
+
+        <section id="contact">
+            <div class="container-fluid bg-dark text-white py-5">
+                <div class="row text-center">
+                    <div class="col mb-5">
+                        <h2>Contact Us</h2>
+                        <p>Have questions? We're here to help!</p>
+                        <form class="d-flex flex-column align-items-center">
+                            <input type="text" class="form-control w-50 mb-3" placeholder="Your Name">
+                            <input type="email" class="form-control w-50 mb-3" placeholder="Your Email">
+                            <textarea class="form-control w-50 mb-3" rows="4" placeholder="Your Message"></textarea>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+       
+        </section>
+
+    </main>
+
+
+    <footer>
+        <div class="container-fluid bg-dark bg-opacity-50 text-white py-5">
+            <div class="row">
+                <div class="col text-center">
+                    <p>&copy; 2025 Spices. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+
+</html>
